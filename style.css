@@ -1,0 +1,68 @@
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.container {
+  width: 100%;
+}
+
+header, footer {
+  background: #acabab;
+  padding: 100px;
+  text-align: center;
+}
+
+.left, .right {
+  width: 20%;
+  height: 55vh;
+  float: left;
+  background: #e6e6e6;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+section {
+  width: 60%;
+  float: left;
+  padding: 10px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+article {
+  background: #ffffff;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+footer {
+  clear: both;
+  height: 10vh;
+}
+
+
+@media screen and (max-width: 600px) {
+  .left, .right, section {
+    width: 100%;
+    float: none;
+  }
+
+  .left {
+    order: 1;
+  }
+
+  section {
+    order: 2;
+  }
+
+  .right {
+    display: none; 
+  }
+
+  article, section {
+    margin-top: 10px;
+  }
+}
+
